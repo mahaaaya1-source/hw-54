@@ -1,0 +1,22 @@
+.Cell {
+  width: 40px;
+  height: 40px;
+  background: #666;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.Cell-open {
+  background: #e6e6e6;
+  border: 1px solid #bbb;
+  cursor: default;
+}
+
+.Cell-item {
+  font-weight: bold;
+  color: #333;
+}

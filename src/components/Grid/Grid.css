@@ -1,0 +1,8 @@
+.Grid {
+  display: grid;
+  grid-template-columns: repeat(6, 40px);
+  gap: 4px;
+  border: 1px solid #ddd;
+  padding: 8px;
+  background: #fafafa;
+}
